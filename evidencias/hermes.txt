@@ -1,0 +1,3 @@
+OK | Hermes carregou AGENTS.md e encontrou skills/vulnerability-analysis/SKILL.md
+OK | Nome da skill: vulnerability-analysis
+OK | Descrição: Conduz revisões defensivas de falhas relatadas em código ou configurações de laboratório, estima o risco e orienta a correção e a validação.
